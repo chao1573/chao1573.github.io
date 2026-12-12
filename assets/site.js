@@ -53,7 +53,7 @@ function changePoster(step) {
   posters[active].hidden = false;
   const card = cards[active];
   featured.href = '#' + card.id;
-  featured.querySelector('small').textContent = '0' + (active + 1) + ' / 03';
+  featured.querySelector('small').textContent = String(active + 1).padStart(2, '0') + ' / ' + String(posters.length).padStart(2, '0');
   featured.lastChild.textContent = ' ' + card.querySelector('h3').textContent.split(':')[0];
 }
 

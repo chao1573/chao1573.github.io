@@ -22,7 +22,7 @@
     <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="AU77 Games 首页"><img src="assets/brand/au77-horizontal-dark.svg" width="1400" height="570" alt="AU77 Games" fetchpriority="high"></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="导航菜单"><span>菜单</span><span class="menu-sign" aria-hidden="true">＋</span></button>
-      <nav id="navigation" class="navigation" aria-label="主导航"><a href="#games">游戏世界</a><a href="#ideas">品牌理念</a><a href="#about">关于我们</a></nav>
+      <nav id="navigation" class="navigation" aria-label="主导航"><a href="#games">游戏世界</a><a href="games/">游戏资料</a><a href="#ideas">品牌理念</a><a href="#about">关于我们</a></nav>
       <span class="header-motto"><i aria-hidden="true"></i> ALWAYS UPWARD</span>
     </div>
   </header>
@@ -33,21 +33,22 @@
           <img src="assets/games/offside-hearts.webp" alt="" fetchpriority="high">
           <img src="assets/games/mafia-love-marco.webp" alt="" hidden>
           <img src="assets/games/pixel-mafia-cover.webp" alt="" hidden>
+          <img class="casino-poster" src="games/casino-empire/media/cover.webp" alt="" hidden>
         </div>
         <div class="hero-copy">
           <h1 id="hero-title" lang="en">Adventure<br><span>Unbound.</span></h1>
           <p class="hero-subtitle">探索无界 · 游戏与创造</p>
-          <a class="button" href="#games">探索三款游戏 <span aria-hidden="true">↓</span></a>
+          <a class="button" href="#games">探索游戏作品 <span aria-hidden="true">↓</span></a>
         </div>
         <div class="gallery" aria-label="游戏海报" role="group">
-          <a id="featured" href="#offside-hearts" aria-live="polite"><small>01 / 03</small> Offside Hearts</a>
+          <a id="featured" href="#offside-hearts" aria-live="polite"><small>01 / 04</small> Offside Hearts</a>
           <button type="button" aria-label="上一张海报" hidden>←</button>
           <button type="button" aria-label="下一张海报" hidden>→</button>
         </div>
       </div>
     </section>
     <section class="section wrap" id="games" aria-labelledby="games-title">
-      <div class="section-heading"><h2 id="games-title">游戏作品</h2><span class="release-badge"><i aria-hidden="true"></i> 三款作品已上线</span></div>
+      <div class="section-heading"><h2 id="games-title">游戏作品</h2><a href="games/">查看游戏资料 ↗</a></div>
       <div class="games-grid">
         <article class="game-card" id="offside-hearts" aria-labelledby="offside-title">
           <div class="game-art art-offside"><img src="assets/games/offside-hearts.webp" width="830" height="1800" alt="Offside Hearts 游戏主视觉：Riley 手持摄影机站在冰球场边" loading="lazy"></div>
@@ -60,6 +61,15 @@
         <article class="game-card" id="pixel-mafia" aria-labelledby="pixel-title">
           <div class="game-art art-pixel"><img src="assets/games/pixel-mafia-cover.webp" width="900" height="900" alt="Pixel Mafia: Idle Empire 游戏角色主视觉：像素风家族领袖与雨夜街区" loading="lazy"></div>
           <div class="game-info"><p class="game-category">像素 · 放置 · 经营策略</p><h3 id="pixel-title">Pixel Mafia: Idle Empire</h3><p class="game-description">从街头小队起步，招募成员，分配工作，逐步拓展街区。离线时事业仍在运转，家族的积累还能传给下一代。</p></div>
+        </article>
+        <article class="game-card" id="casino-empire" aria-labelledby="casino-title">
+          <div class="game-art art-casino"><img src="games/casino-empire/media/cover.webp" width="844" height="1500" alt="赌城大亨主角与 Emma 站在灯火通明的赌场外" loading="lazy"></div>
+          <div class="game-info">
+            <p class="game-category">单机 · 商业模拟</p>
+            <h3 id="casino-title">赌城大亨</h3>
+            <p class="game-description">接手一家小赌场，招募经理、管理现金流，再决定何时把生意拓展到下一座城市。</p>
+            <a class="game-details" href="games/casino-empire/">了解 Casino Empire ↗</a>
+          </div>
         </article>
       </div>
     </section>

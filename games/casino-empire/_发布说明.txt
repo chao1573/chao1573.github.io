@@ -1,0 +1,17 @@
+Casino Empire 网站资料与上架核对
+
+发布后可填入 App Store Connect 的地址
+Marketing URL       https://chao1573.github.io/games/casino-empire/
+Support URL         https://chao1573.github.io/games/casino-empire/support.html
+Privacy Policy URL  https://chao1573.github.io/games/casino-empire/privacy.html
+
+以上地址的页面均提供英文和简体中文。确认公开页面可以访问后再填写后台。
+
+公开前核对
+1. 确认 Casino Empire 的运营主体正式名称和支持邮箱。当前邮箱沿用 AU77 已有游戏支持资料中的 chao1573@qq.com。
+2. 用最终 iOS 发行包和第三方 SDK 清单确认广告、分析、诊断、跟踪、云同步等实际行为，更新隐私声明、正式生效日期与 App Privacy 后台答复。项目当前的本地存档代码不是发行包数据行为的完整证据。
+3. 营销页复用 V1.1 标题图和现有英语商店截图。截图出自当前项目前期商店资料制作流程，送审前与发行版显示对照。
+
+Apple 字段说明
+https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/
+https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/

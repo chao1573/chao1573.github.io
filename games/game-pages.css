@@ -1,0 +1,110 @@
+:root {
+  color-scheme: dark;
+  --night: #101523;
+  --panel: #1b2336;
+  --line: #3b4053;
+  --gold: #f3c681;
+  --text: #fff7ed;
+  --muted: #ced1dd;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 24px; }
+body { margin: 0; background: var(--night); color: var(--text); font: 16px/1.7 system-ui, "Microsoft YaHei", sans-serif; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--gold); text-underline-offset: .23em; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
+.shell { width: min(calc(100% - 36px), 1120px); margin-inline: auto; }
+.skip { position: absolute; top: 8px; left: 16px; background: var(--night); padding: 8px 12px; z-index: 2; }
+.skip:not(:focus) { transform: translateY(-130%); }
+.header, .footer, nav { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 24px; }
+.header { justify-content: space-between; padding-block: 8px 16px; }
+.brand { width: 220px; }
+nav a, .footer a { color: var(--muted); text-decoration: none; }
+nav a:hover, nav a[aria-current], .footer a:hover { color: var(--gold); text-decoration: underline; }
+.language { padding-left: 16px; border-left: 1px solid var(--line); }
+.feature { background: linear-gradient(135deg, #2c2336, var(--panel)); overflow: hidden; border: 1px solid var(--line); border-radius: 24px; display: grid; grid-template-columns: 1.12fr 1fr; }
+.feature-copy { align-self: center; padding: clamp(26px, 6vw, 76px); }
+.cover { width: 100%; height: 100%; max-height: 690px; object-fit: cover; object-position: center top; }
+.kicker { margin: 0 0 12px; color: var(--gold); font-size: 13px; letter-spacing: .1em; }
+h1, h2, h3 { line-height: 1.18; }
+h1 { margin: 0 0 14px; font-size: clamp(38px, 7vw, 80px); letter-spacing: -.045em; }
+h2 { margin: 0 0 18px; font-size: clamp(25px, 4vw, 40px); }
+h3 { margin-bottom: 12px; }
+.subtitle { color: var(--gold); font-size: 22px; margin: 0; }
+.feature-copy > p:last-of-type, .reading p, .cards p { color: var(--muted); }
+.button { display: inline-flex; gap: 12px; align-items: center; color: #23180b; background: var(--gold); padding: 11px 18px; border-radius: 100px; font-weight: 700; text-decoration: none; }
+.button:hover { background: #ffe1b5; }
+.block { margin-block: clamp(38px, 6vw, 76px); }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.cards article { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
+.cards h3 { margin: 0; }
+.cards p { margin: 10px 0 20px; }
+.cards img { width: 100%; margin-top: auto; border-radius: 12px; }
+.reading { max-width: 760px; overflow-wrap: anywhere; }
+.reading h1 { font-size: clamp(38px, 6vw, 65px); }
+.reading h2:not(:first-child) { font-size: 25px; margin-top: 28px; }
+.reading h3 { margin-top: 24px; }
+.reading[id] { border-top: 1px solid var(--line); padding-top: 26px; }
+.note { padding: 12px 18px; border-left: 3px solid var(--gold); background: var(--panel); color: var(--muted); }
+.footer { border-top: 1px solid var(--line); padding-block: 22px; }
+@media (max-width: 660px) {
+  .header { gap: 0 20px; }
+  nav { gap: 9px 18px; font-size: 14px; }
+  .feature { grid-template-columns: 1fr; }
+  .cover { aspect-ratio: 5 / 4; height: auto; object-position: center 48%; }
+  .cards { grid-template-columns: 1fr; }
+  .cards img { max-width: 300px; margin-inline: auto; }
+}
+
+/* Shared game information and policy layouts. */
+:root { --gold: #ffab68; --night: #111318; --panel: #1a1e26; }
+.header nav { font-size: 14px; gap: 10px 16px; }
+.header nav a[lang] { font-size: 13px; }
+.page-heading { margin-bottom: 20px; }
+main > .reading, main > .reading + .reading { margin-block: 28px; }
+main > .reading:last-child { margin-bottom: 54px; }
+main section.reading[id]:first-of-type { border: 0; padding-top: 0; }
+main .contact, main .call { padding: 12px 16px; background: var(--panel); border-radius: 12px; }
+.cover.mafialove { object-position: center 36%; }
+.cover.offsidehearts { object-position: center 49%; }
+
+.xiangqin .hero { margin-block: 24px; }
+.xiangqin .hero, .xiangqin .panel { max-width: 820px; }
+.xiangqin .eyebrow, .xiangqin .meta { color: var(--gold); }
+.xiangqin .meta { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; }
+.xiangqin .policy { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 30px; align-items: start; padding-bottom: 40px; }
+.toc { display: grid; gap: 5px; padding: 14px; background: var(--panel); border-radius: 12px; }
+.xiangqin .content section { padding-block: 20px; border-bottom: 1px solid var(--line); }
+.data-wrap { max-width: 100%; overflow-x: auto; }
+.data { width: 100%; border-collapse: collapse; font-size: 14px; }
+.data th, .data td { border: 1px solid var(--line); padding: 10px; vertical-align: top; text-align: start; }
+.data th { background: var(--panel); }
+
+.pixel-mafia .hero, .pixel-mafia .story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(18px, 5vw, 64px);
+  align-items: center;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 24px;
+  padding: clamp(18px, 4vw, 46px);
+}
+.pixel-mafia .story.reverse figure { order: 2; }
+.pixel-mafia .story img, .pixel-mafia .hero-art img { max-height: 560px; width: auto; margin-inline: auto; border-radius: 12px; }
+.pixel-mafia figure { margin: 0; }
+.pixel-mafia figcaption { text-align: center; margin-top: 10px; color: var(--muted); font-size: 13px; }
+.pixel-mafia .wordmark { color: var(--gold); font-size: clamp(32px, 6vw, 66px); line-height: .95; margin: 0 0 20px; font-weight: 800; }
+.pixel-mafia h1 { font-size: clamp(30px, 4vw, 56px); }
+.pixel-mafia .eyebrow { color: var(--gold); font-size: 13px; }
+.pixel-mafia .intro, .pixel-mafia .story, .pixel-mafia .english, .pixel-mafia .release { margin-block: 36px; }
+.pixel-mafia .features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.pixel-mafia .features article { padding: 15px 18px; background: var(--panel); border-radius: 14px; }
+.pixel-mafia .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.pixel-mafia .button.secondary { background: transparent; border: 1px solid var(--line); color: var(--text); }
+@media (max-width: 660px) {
+  .pixel-mafia .hero, .pixel-mafia .story, .pixel-mafia .features, .xiangqin .policy { grid-template-columns: minmax(0, 1fr); }
+  .pixel-mafia .story.reverse figure { order: 0; }
+  .xiangqin .toc { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .xiangqin .data { min-width: 400px; }
+}

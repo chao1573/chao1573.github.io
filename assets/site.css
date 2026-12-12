@@ -49,7 +49,7 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .hero-art { position: absolute; inset: 0 0 0 28%; z-index: -1; overflow: hidden; border-radius: 0 29px 29px 0; mask-image: linear-gradient(90deg, transparent, black 30%); }
 .hero-art img { width: 100%; height: 100%; object-fit: cover; object-position: center 49%; }
-.hero-art img:nth-child(2) { object-position: center 44%; }
+.hero-art img:nth-child(2) { object-position: center 38%; }
 .hero-art img:nth-child(3) { object-position: center 33%; }
 .hero-art::after {
   content: "";
@@ -105,7 +105,7 @@ h2 { margin: 0; font-size: clamp(30px, 3.4vw, 49px); letter-spacing: -.03em; }
 .game-art img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
 .game-card:hover .game-art img { transform: scale(1.035); }
 .art-offside img { object-position: center 54%; }
-.art-mafia img { object-position: center 45%; }
+.art-mafia img { object-position: center 40%; }
 .art-pixel img { object-position: center 40%; }
 .game-info { padding: clamp(18px, 2vw, 29px); border-top: 2px solid var(--accent); }
 .game-category { color: var(--accent); font-size: 13px; margin: 0 0 10px; }

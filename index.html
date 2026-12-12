@@ -21,50 +21,51 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="AU77 Games 首页"><img src="assets/brand/au77-horizontal-dark.svg" width="1400" height="570" alt="AU77 Games" fetchpriority="high"></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation"><span>菜单</span><span class="menu-sign" aria-hidden="true">＋</span></button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="导航菜单"><span>菜单</span><span class="menu-sign" aria-hidden="true">＋</span></button>
       <nav id="navigation" class="navigation" aria-label="主导航"><a href="#games">游戏世界</a><a href="#ideas">品牌理念</a><a href="#about">关于我们</a></nav>
       <span class="header-motto"><i aria-hidden="true"></i> ALWAYS UPWARD</span>
     </div>
   </header>
   <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> AU77 GAMES / 冒险与探索</p>
-        <h1 id="hero-title">Adventure<br><span>Unbound.</span></h1>
-        <p class="hero-subtitle">探索无界 · 游戏与创造</p>
-        <p class="intro">从冰场边的心动，到暗夜中的抉择，<br>再到像素城市里的家族传奇。三个世界，等你走进。</p>
-        <div class="hero-actions"><a class="button" href="#games">探索游戏世界 <span aria-hidden="true">↗</span></a><a class="text-link" href="#about">认识 AU77 <span aria-hidden="true">→</span></a></div>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true">
+        <img src="assets/games/offside-hearts.webp" alt="" fetchpriority="high">
+        <img src="assets/games/mafia-love.webp" alt="" hidden>
+        <img src="assets/games/pixel-mafia-cover.webp" alt="" hidden>
       </div>
-      <div class="hero-worlds" aria-label="AU77 三款游戏的项目主视觉">
-        <div class="world-collage">
-          <a class="world-poster poster-mafia" href="#mafia-love" aria-label="了解 Mafia Love"><img src="assets/games/mafia-love.webp" width="900" height="1599" alt="Mafia Love：豪宅、暗金标题与神秘账本"><span>MAFIA LOVE</span></a>
-          <a class="world-poster poster-offside" href="#offside-hearts" aria-label="了解 Offside Hearts"><img src="assets/games/offside-hearts.webp" width="830" height="1800" alt="Offside Hearts：纪录片制作人 Riley 与暮色中的冰球场"><span>OFFSIDE HEARTS</span></a>
-          <a class="world-poster poster-pixel" href="#pixel-mafia" aria-label="了解 Pixel Mafia"><img src="assets/games/pixel-mafia.webp" width="900" height="1200" alt="Pixel Mafia：像素风家族领袖与雨夜城市"><span>PIXEL MAFIA</span></a>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AU77 GAMES</p>
+          <h1 id="hero-title" lang="en">Adventure<br><span>Unbound.</span></h1>
+          <p class="hero-subtitle">探索无界 · 游戏与创造</p>
+          <a class="button" href="#games">探索三款游戏 <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="worlds-caption"><span>THREE WORLDS. YOUR ADVENTURE.</span><span>03 GAMES / NOW AVAILABLE</span></p>
+        <div class="gallery" aria-label="游戏海报" role="group">
+          <a id="featured" href="#offside-hearts" aria-live="polite"><small>01 / 03</small> Offside Hearts</a>
+          <button type="button" aria-label="上一张海报" hidden>←</button>
+          <button type="button" aria-label="下一张海报" hidden>→</button>
+        </div>
       </div>
-      <div class="hero-bottom"><a href="#games">向下探索 <span aria-hidden="true">↓</span></a><span>每一次探索，都是新的开始。</span><span>01 / THE ADVENTURE BEGINS</span></div>
     </section>
-    <div class="brand-strip" aria-hidden="true"><div class="wrap strip-inner"><span>ADVENTURE UNBOUND</span><i>↗</i><span>探索无界</span><i>↗</i><span>ALWAYS UPWARD</span><i class="optional">↗</i><span class="optional">始终向上</span></div></div>
     <section class="section wrap" id="games" aria-labelledby="games-title">
-      <div class="section-heading"><div><p class="section-label">01 / OUR GAMES</p><h2 id="games-title">三个世界，<br class="mobile-break">三种精彩。</h2></div><p class="section-note">我们的三款游戏，现已上线。<br>在故事中做出选择，在经营中书写传奇。</p></div>
+      <div class="section-heading"><div><p class="section-label">01 / OUR GAMES</p><h2 id="games-title">游戏作品</h2></div></div>
       <div class="games-grid">
         <article class="game-card" id="offside-hearts" aria-labelledby="offside-title">
-          <div class="game-art art-offside"><img src="assets/games/offside-hearts.webp" width="830" height="1800" alt="Offside Hearts 游戏主视觉：Riley 手持摄影机站在冰球场边" loading="lazy"><span class="release-badge"><i aria-hidden="true"></i> 已上线</span><span class="art-index" aria-hidden="true">01 / OFFSIDE HEARTS</span></div>
-          <div class="game-info"><p class="game-category">冰球 · 恋爱 · 互动剧情</p><h3 id="offside-title">Offside Hearts</h3><p class="game-hook">冰场之外，心动入场。</p><p class="game-description">跟随纪录片制作人 Riley 走进冰球世界，在镜头、事业与心动之间做出选择。靠近不同的他，也保留属于自己的方向。</p><div class="game-tags"><span>多线故事</span><span>关系选择</span><span>独立路线</span></div></div>
+          <div class="game-art art-offside"><img src="assets/games/offside-hearts.webp" width="830" height="1800" alt="Offside Hearts 游戏主视觉：Riley 手持摄影机站在冰球场边" loading="lazy"><span class="release-badge"><i aria-hidden="true"></i> 已上线</span></div>
+          <div class="game-info"><p class="game-category">冰球 · 恋爱 · 互动剧情</p><h3 id="offside-title">Offside Hearts</h3><p class="game-description">作为纪录片制作人 Riley，你要跟拍一支冰球队。镜头之外，你会与谁走得更近？又会为自己的电影留下哪些片段？</p></div>
         </article>
         <article class="game-card" id="mafia-love" aria-labelledby="mafia-title">
-          <div class="game-art art-mafia"><img src="assets/games/mafia-love.webp" width="900" height="1599" alt="Mafia Love 游戏启动主视觉：酒红帷幕、豪宅与失踪账本的线索" loading="lazy"><span class="release-badge"><i aria-hidden="true"></i> 已上线</span><span class="art-index" aria-hidden="true">02 / MAFIA LOVE</span></div>
-          <div class="game-info"><p class="game-category">黑帮 · 恋爱 · 互动小说</p><h3 id="mafia-title">Mafia Love</h3><p class="game-hook">危险与心动，只隔一次选择。</p><p class="game-description">一场豪宅晚宴，一本失踪的账本。扮演 Elena，走入 Vescari 家族的秘密，在 Marco、Luca 与独立前行之间，决定自己的故事。</p><div class="game-tags"><span>悬疑叙事</span><span>多重结局</span><span>短信互动</span></div></div>
+          <div class="game-art art-mafia"><img src="assets/games/mafia-love.webp" width="900" height="1599" alt="Mafia Love 游戏启动主视觉：酒红帷幕、豪宅与失踪账本的线索" loading="lazy"><span class="release-badge"><i aria-hidden="true"></i> 已上线</span></div>
+          <div class="game-info"><p class="game-category">黑帮 · 恋爱 · 互动小说</p><h3 id="mafia-title">Mafia Love</h3><p class="game-description">豪宅晚宴上，一本账本不翼而飞。扮演 Elena，查看照片、回复短信，决定相信 Marco、Luca，还是独自追查真相。</p></div>
         </article>
         <article class="game-card" id="pixel-mafia" aria-labelledby="pixel-title">
-          <div class="game-art art-pixel"><img src="assets/games/pixel-mafia-cover.webp" width="900" height="900" alt="Pixel Mafia: Idle Empire 游戏角色主视觉：像素风家族领袖与雨夜街区" loading="lazy"><span class="release-badge"><i aria-hidden="true"></i> 已上线</span><span class="art-index" aria-hidden="true">03 / PIXEL MAFIA</span></div>
-          <div class="game-info"><p class="game-category">像素 · 放置 · 经营策略</p><h3 id="pixel-title">Pixel Mafia<span class="game-subtitle">Idle Empire / 黑道放置</span></h3><p class="game-hook">从街头小队，到家族传奇。</p><p class="game-description">招募成员、安排事业、积累离线收益，在像素城市中扩展版图。经营关系、布局发展，让家族的故事一代代延续。</p><div class="game-tags"><span>离线成长</span><span>街区经营</span><span>世代传承</span></div></div>
+          <div class="game-art art-pixel"><img src="assets/games/pixel-mafia-cover.webp" width="900" height="900" alt="Pixel Mafia: Idle Empire 游戏角色主视觉：像素风家族领袖与雨夜街区" loading="lazy"><span class="release-badge"><i aria-hidden="true"></i> 已上线</span></div>
+          <div class="game-info"><p class="game-category">像素 · 放置 · 经营策略</p><h3 id="pixel-title">Pixel Mafia: Idle Empire</h3><p class="game-description">从街头小队起步，招募成员，分配工作，逐步拓展街区。离线时事业仍在运转，家族的积累还能传给下一代。</p></div>
         </article>
       </div>
     </section>
     <section class="section principles wrap" id="ideas" aria-labelledby="ideas-title">
-      <div class="section-heading"><div><p class="section-label">02 / OUR PHILOSOPHY</p><h2 id="ideas-title">向未知探索，<br class="mobile-break">向热爱前行。</h2></div><p class="section-note">Adventure Unbound，是我们对探索的想象。<br>Always Upward，是我们始终前行的方向。</p></div>
+      <div class="section-heading"><div><p class="section-label">02 / OUR PHILOSOPHY</p><h2 id="ideas-title">品牌理念</h2></div></div>
       <div class="values">
         <article class="value"><div class="value-top"><span>01 / ADVENTURE</span><b aria-hidden="true">↗</b></div><h3>探索无界</h3><p>保持好奇，不为想象设限。在未知中发现灵感，让每个有趣的念头，都有开启冒险的可能。</p></article>
         <article class="value"><div class="value-top"><span>02 / CREATION</span><b aria-hidden="true">＋</b></div><h3>游戏与创造</h3><p>从创意出发，把想法变成体验。我们希望用游戏连接想象与快乐，让探索本身充满乐趣。</p></article>

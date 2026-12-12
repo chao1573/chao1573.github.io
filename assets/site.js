@@ -41,3 +41,23 @@ if ('IntersectionObserver' in window) {
 }
 
 document.querySelector('#year').textContent = new Date().getFullYear();
+document.documentElement.classList.add('js');
+const posters = document.querySelectorAll('.hero-art img');
+const cards = document.querySelectorAll('.game-card');
+const featured = document.querySelector('#featured');
+let active = 0;
+
+function changePoster(step) {
+  posters[active].hidden = true;
+  active = (active + step + posters.length) % posters.length;
+  posters[active].hidden = false;
+  const card = cards[active];
+  featured.href = '#' + card.id;
+  featured.querySelector('small').textContent = '0' + (active + 1) + ' / 03';
+  featured.lastChild.textContent = ' ' + card.querySelector('h3').textContent.split(':')[0];
+}
+
+document.querySelectorAll('.gallery button').forEach((button, index) => {
+  button.hidden = false;
+  button.addEventListener('click', () => changePoster(index ? 1 : -1));
+});

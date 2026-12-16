@@ -1,5 +1,4 @@
 ownerdomain=au77.com
-# US President (iOS) uses shared sellers Google AdMob (pub-7436196909556172) and Unity Ads (1469385) via LevelPlay.
 google.com, pub-7436196909556172, DIRECT, f08c47fec0942fa0
 ironsrc.com, 710177, DIRECT
 

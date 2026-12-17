@@ -10,4 +10,4 @@ Pixel Mafia — https://chao1573.github.io/games/pixel-mafia/
 相亲练习手册 — https://chao1573.github.io/games/xiangqin/
 
 已把源站页面内相互引用更新为本站相对地址。源仓库和原商店字段不受此迁移影响。新地址可公开访问后，才替换商店登记中的旧地址。
-《相亲练习手册》的公开联系邮箱为 chao1573@qq.com。运营主体与隐私政策生效状态仍需在上架前核对。
+《相亲练习手册》的公开联系邮箱为 support@au77.com。运营主体与隐私政策生效状态仍需在上架前核对。

@@ -52,6 +52,7 @@ img { display: block; max-width: 100%; height: auto; }
 .hero-art img:nth-child(2) { object-position: center 38%; }
 .hero-art img:nth-child(3) { object-position: center 33%; }
 .hero-art .casino-poster, .art-casino img { object-position: center 45%; }
+.hero-art .president-poster, .art-president img { object-position: center 24%; }
 .hero-art::after {
   content: "";
   position: absolute;

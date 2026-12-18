@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /company/logo/
+Disallow: /company/

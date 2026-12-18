@@ -1,1 +1,5 @@
 theme: jekyll-theme-cayman
+
+exclude:
+  - company/立项思路
+  - company/运营规范
